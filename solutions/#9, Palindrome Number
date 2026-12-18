@@ -1,0 +1,13 @@
+class Solution(object):
+    def isPalindrome(self, x):
+        """
+        :type x: int
+        :rtype: bool
+        """
+        y = str(x)
+        if y == y[::-1]:
+            return True
+        return False
+
+#works because integers cannot be indexed, but strings can. 
+#By converting to string and then checking if y normally vs y reading backwards are the same, we get to definition of palindrome
