@@ -1,0 +1,16 @@
+class Solution(object):
+    def twoSum(self, nums, target):
+        """
+        :type nums: List[int]
+        :type target: int
+        :rtype: List[int]
+        """
+        sol = []
+        for i in range(len(nums)):
+            newnum = nums[:i]+nums[i+1:]
+            if target-nums[i] in newnum:
+                newindex = newnum.index(target-nums[i])
+                if newindex<i:
+                    return [i,newindex]
+                else:
+                    return [i,newindex+1]
